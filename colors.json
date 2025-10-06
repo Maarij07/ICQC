@@ -1,0 +1,13 @@
+{
+  "primary": "#1e40af",
+  "secondary": "#475569", 
+  "tertiary": "#f8fafc",
+  "success": "#16a34a",
+  "warning": "#d97706",
+  "danger": "#dc2626",
+  "neutral": "#52525b",
+  "background": "#ffffff",
+  "surface": "#f1f5f9",
+  "accent": "#6366f1",
+  "hero_bg": "#101D2D"
+}
